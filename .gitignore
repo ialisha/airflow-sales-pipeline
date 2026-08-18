@@ -1,0 +1,12 @@
+# Python virtual environment
+.venv/
+venv/
+ENV/
+
+# Airflow logs and state
+logs/
+*.log
+
+# Environment and sensitive configs
+.env
+airflow.cfg
